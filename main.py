@@ -5,7 +5,6 @@ def page2():
 
 pg = st.navigation([
     st.Page("Blackbean taco's.py", title="Blackbean taco's", icon="🔥"),
-            ),
     st.Page("Linzen curry.py", title="Linzen curry", icon=":material/favorite:"),
     st.Page(
         "https://docs.streamlit.io",
