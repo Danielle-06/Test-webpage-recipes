@@ -2,7 +2,7 @@ import streamlit as st
 import numpy as np
 
 st.title("Danielle's recipes")
-st.header("Black bean taco's")
+st.header("Linzen curry")
 
 st.markdown(
     """ 

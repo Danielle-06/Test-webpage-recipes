@@ -12,7 +12,7 @@ st.markdown(
     """
 )
 
-array = np.array([2, 20, 100, 120, 5, 1, 0.25, 25, 5, 15])
+array = np.array([2, 20, 100, 120, 5,25, 1, 0.25, 25, 5, 15])
 col1, col2, col3 = st.columns(3)
 
 with col1:
@@ -31,16 +31,21 @@ st.checkbox(f"{array[1]} g walnuts")
 st.checkbox(f"{array[2]} g mushrooms")
 st.checkbox(f"{array[3]} g of cooked black beans")
 st.checkbox(f"{array[4]} g of taco spices")
+st.checkbox(f"{array[5]} g of salsa")
 st.subheader("Toppings:")
-st.checkbox(f"{array[5]} tomatoes")
-st.checkbox(f"{array[6]} cucumber")
-st.checkbox(f"{array[7]} g of salad")
-st.checkbox(f"{array[8]} g Sambal oelek")
-st.checkbox(f"{array[9]} g Pickeled jalapenoes")
+st.checkbox(f"{array[6]} tomatoes")
+st.checkbox(f"{array[7]} cucumber")
+st.checkbox(f"{array[8]} g of salad")
+st.checkbox(f"{array[9]} g Sambal oelek")
+st.checkbox(f"{array[10]} g Pickeled jalapenoes")
 
 st.markdown(
     """ 
-
-
+Rooster de walnoten in een pan op middelhoog vuur.
+Blitz in een foodprocessor de champigions walnoten en zwarte bonen samen tot een fijne pasta.
+Bak de pasta in een pan op middelhoog vuur en voeg de salsa toe met de taco kruiden.
+Verspreid de vulling over je tortilla's vouw ze dubbel en bak in een pan met wat olie. 
+Snij gedurende het opbakken van de tortilla's de toppings.
+Eetsmakelijk.
     """
 )
